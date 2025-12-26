@@ -1,0 +1,14 @@
+names:
+- mask_weared_incorrect
+- with_mask
+- without_mask
+nc: 3
+roboflow:
+  license: CC BY 4.0
+  project: face-mask-0zmpv
+  url: https://universe.roboflow.com/yolov8-dataset/face-mask-0zmpv/dataset/1
+  version: 1
+  workspace: yolov8-dataset
+test: ../test/images
+train: ../train/images
+val: ../valid/images
